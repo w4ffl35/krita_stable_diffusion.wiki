@@ -1,5 +1,3 @@
-# FAQ
-
 ## Installation
 
 ### Where can I download Stable Diffusion model?
