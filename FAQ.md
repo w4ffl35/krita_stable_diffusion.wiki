@@ -6,6 +6,6 @@ The [download link](https://huggingface.co/CompVis/stable-diffusion-v1-4) in the
 
 1. Create a hugging face account
 2. Click the accept button on the linked download page
-3. *[DOWNLOAD](https://huggingface.co/CompVis/stable-diffusion-v-1-4-original/resolve/main/sd-v1-4.ckpt)*
+3. **[DOWNLOAD](https://huggingface.co/CompVis/stable-diffusion-v-1-4-original/resolve/main/sd-v1-4.ckpt)**
 
 ![image](https://user-images.githubusercontent.com/25737761/191568952-ee9369fd-acf8-49c0-8230-cb8b11043df2.png)
